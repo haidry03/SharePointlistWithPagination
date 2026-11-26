@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "c26f4c51-d931-4755-ad58-8abed01adcc5",
+  "alias": "ListBrowserWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": {
+        "default": "Other"
+      },
+      "title": {
+        "default": "SharePoint List Browser"
+      },
+      "description": {
+        "default": "Browse and filter SharePoint list items with server-side pagination."
+      },
+      "officeFabricIconFontName": "Page",
+      "properties": {
+        "listTitle": "",
+        "displayColumns": "Title,ID,Modified"
+      }
+    }
+  ]
+}

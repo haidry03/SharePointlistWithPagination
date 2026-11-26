@@ -1,0 +1,36 @@
+.listBrowser {
+  color: "[theme:bodyText, default:#323130]";
+}
+
+.toolbar {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.control {
+  flex: 1 1 180px;
+  min-width: 160px;
+  max-width: 320px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  padding-bottom: 2px;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.pageLabel {
+  min-width: 54px;
+  text-align: center;
+}

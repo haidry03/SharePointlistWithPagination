@@ -1,3 +1,18 @@
+# Build output
+node_modules/
+lib/
+dist/
+temp/
+solution/
+*.sppkg
+*.tsbuildinfo
+.heft/
+.rush/
+.npm/
+.env
+.env.*
+!.env.example
+
 # Logs
 logs
 *.log

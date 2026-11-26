@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "sharepoint-list-browser-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/listBrowser/ListBrowserWebPart.js",
+          "manifest": "./src/webparts/listBrowser/ListBrowserWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ListBrowserWebPartStrings": "./lib/webparts/listBrowser/loc/{locale}.js"
+  }
+}
